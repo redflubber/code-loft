@@ -1,5 +1,5 @@
 #!/bin/bash
-# Part of code-loft
+# Part of redflubber/code-loft
 # SPDX-License-Identifier: GPL-3.0-only
 # Generic logging tools
 : "${LOGH_FILE_FALLBACK:=/tmp/bash_helper_fallback.log}"
